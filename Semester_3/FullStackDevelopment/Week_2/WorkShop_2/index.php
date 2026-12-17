@@ -1,7 +1,6 @@
 <?php
 require_once __DIR__ . '/functions.php';
 
-// All study resources are stored here. Add or edit items in this array.
 $featuredCourses = [
     [
         'id' => 'math-formula-guide',
@@ -148,7 +147,7 @@ $totalWeeks = getTotalWeeks($featuredCourses);
           LearnSpace
         </a>
 
-        <!-- CSS-only responsive mobile toggle checkbox -->
+       
         <input
           type="checkbox"
           id="nav-toggle"
@@ -184,13 +183,9 @@ $totalWeeks = getTotalWeeks($featuredCourses);
       </div>
     </header>
 
-    <!-- =====================================================================
-         MAIN CONTENT WRAPPER
-         ===================================================================== -->
+   
     <main id="main-content">
-      <!-- ===================================================================
-           4. HERO SECTION — Architectural Editorial Monograph Split
-           =================================================================== -->
+  
       <section class="hero-section" id="home" aria-labelledby="hero-heading">
         <div class="container">
           <!-- Editorial Folio Strip -->
